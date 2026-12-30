@@ -1,0 +1,277 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .top-bar{
+            height: 27px;
+            background: #a96872;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+            font-size: 11px;
+        }
+        .Social{
+            display: flex;
+            gap: 18px;
+        }
+        header {
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 5%;
+            background-color: white;
+            border-bottom: 1px solid white;
+        }
+        .logo{
+            width: 170px;
+            text-align: center;
+        }
+        .logo h2{
+            display: block;
+            font-size: 21px;
+            letter-spacing: 3px;
+        }
+        .logo small{
+            font-size: 9px;
+            letter-spacing: 4px;
+        }
+        .navigation{
+            justify-content: space-between;
+            display: inline-block;
+        }
+        .hero img{
+            height: 450px;
+            width: 95%;
+            margin-left: 30px;
+            
+        }
+        .hero-contant{
+            position: absolute;
+            top: 200px;
+            left: 80px;
+            gap: 38px;
+        }
+        .hero-contant p{
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .hero-contant h1{
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+        .hero-contant button{
+            border: none;
+            background: #a96872;
+            color: white;
+            padding: 11px 22px;
+            font-size: 11px;
+        }
+        .features {
+            width: 92%;
+            margin: -1px auto 20px;
+            padding: 16px 25px;
+            background: white;
+            box-shadow: 0 3px 12px gray;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        .feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .feature i {
+            font-size: 25px;
+            color: #a96872;
+        }
+        .feature h4 {
+            font-size: 11px;
+            margin-bottom: 4px;
+        }
+        .feature p {
+            font-size: 9px;
+            color: #777;
+        }
+        .category{
+            padding: 15px 5% 25px;
+            text-align: center;
+        }
+        .category h2{
+            font-size: 17px;
+        }
+        .line {
+            width: 40px;
+            height: 2px;
+            background: #a96872;
+            margin: auto;
+        }
+        .category-parent{
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+        }
+        .category-product{
+            width: 16%;
+        }
+        .category img{
+            height: 130px;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+        .category h3{
+            font-size: 10px;
+            margin-top: 10px;
+        }
+        .offer-section{
+            width: 90%;
+            height: 300px;
+            background-color: #a96872;
+            color: white;
+            display: flex;
+            margin-left: 70px;
+        }
+        .offer-text{
+            font-size: 16px;
+            padding: 35px;
+        }
+         .offer-text h2{
+            font-size: 37px;
+         }
+         .offer-text p{
+            font-size: 16px;
+            letter-spacing: 1px;
+         }
+         .offer-text button{
+            background-color: white;
+            color: #a96872;
+            margin-top: 15px;
+         }
+         .offer-image{
+            height: 300px;
+            width: 65%;
+            margin-left: 100px;
+         }
+         .offer-image img{
+            width: 100%;
+            height: 100%;
+         }
+         .Sellers{
+            padding: 5px;
+         }
+         .heading{
+            margin-left: 500px;
+         }
+         .card-parent{
+            margin-left: 90px;
+         }
+         .card{
+            height: 400px;
+            width: 250px;
+            background-color: whitesmoke;
+            border: 1px solid black;
+            border-radius: 10px;
+            box-shadow: 10px 8px 7px gray;
+            margin: 10px 10px 10px 10px;
+            padding: 10px;
+            text-align: center;
+            display: inline-block;
+         }
+         .card img{
+            height: 75%;
+            width: 97%;
+         }
+         .card h3{
+            font-size: 17px;
+         }
+         .card p{
+            color: #a96872;
+            font-weight: bold;
+            font-size: 13px;
+         }
+         .card button{
+            width: 90%;
+            padding: 8px;
+            color: white;
+            background-color: #a96872;
+         }
+         .service{
+            border: 1px solid wheat;
+            justify-content: space-around;
+            display: flex;
+            height: 60px;
+         }
+         .item{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+         }
+         .item i{
+            color: #a96872;
+         }
+         .item h4{
+            font-size: 10px;
+         }
+         .item p{
+            font-size: 9px;
+            color: #a96872;
+        }
+        footer{
+            background-color: #a96872;
+            color: white;
+            padding: 30px;
+        }
+        .name{
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 5%;
+            background-color: #a96872;
+            color: white;
+        }
+        .name h2{
+            font-size: 41px;
+            letter-spacing: 3px;
+         }
+         .name h4{
+            font-size: 20px;
+            letter-spacing: 4px;
+         }
+        .footer-socail{
+            position: relative;
+            top: 50px;
+            left: 2px;
+            /* display: flex; */
+            gap: 18px;
+        }
+        .list{
+            list-style: none;
+            margin-bottom: 10px;
+            margin-left: 100px;
+            justify-content: space-between;
+        }
+        .colum li{
+            list-style: none;
+            margin-bottom: 15px;
+        }
+        .subscribe{
+            padding: 10px;
+        }
+        .subscribe button{
+            padding: 10px;
+            background-color: #f2657a;
+        }
+        .copyright{
+            position: relative;
+            top: 0;
+            height: 20px;
+            background-color: #a96872;
+            text-align: center;
+            margin-top: 20px;
+        }
